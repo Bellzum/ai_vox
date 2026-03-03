@@ -1,0 +1,362 @@
+==========================================================================
+CANVA PRESENTATION PROMPT — UPDATED WITH REAL BUSINESS DATA
+Omotenashi Care × Kaizen Agent — Hackathon Pitch
+7 Slides · 3 Minutes · Judge-Ready
+==========================================================================
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+PART 1 — CANVA MAGIC DESIGN PROMPT (paste into Canva AI)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Create a 7-slide hackathon pitch deck with a dark professional theme.
+Background: deep navy #0D1B2A. Accent: teal #00D4A1. Text: warm white
+#F5F0E8. Headlines: Syne Bold or Montserrat ExtraBold. Body: DM Sans.
+
+The deck is for an AI healthcare startup in Japan targeting foreign
+patients and small clinics. Style: modern, data-driven, bold stats,
+rounded card layouts. No plain bullet lists — use icon + text rows,
+large stat callouts, and two-column layouts throughout.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+PART 2 — SLIDE-BY-SLIDE CONTENT (real data, exact text)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+──────────────────────────────────────────────────────────────────────────
+SLIDE 1 — TITLE  (0:00–0:10)
+──────────────────────────────────────────────────────────────────────────
+
+VISUAL: Full dark navy slide. Large ⛩️ icon top center. Teal gradient
+accent bar on left edge. Two small app badge icons bottom right.
+
+HEADLINE (60pt bold):
+  No Patient Left Behind.
+
+SUBHEADLINE (24pt):
+  Omotenashi Care × Kaizen Agent
+  AI-Powered Healthcare for Japan's 3.95 Million Foreign Residents
+
+TAGS (pill badges):
+  ⛩️ Omotenashi AI    ⚙️ Agentic Workforce    🔧 TRAE · MiniMax · Agora
+
+SPEAKER NOTES (10 seconds):
+"Good [morning/afternoon]. Japan has 3.95 million foreign residents.
+95% of hospitals say they are not ready for them. We are."
+
+──────────────────────────────────────────────────────────────────────────
+SLIDE 2 — THE PROBLEM  (0:10–0:55)
+──────────────────────────────────────────────────────────────────────────
+
+VISUAL: Dark background. Four large stat callout boxes across the top.
+Three problem cards below in a row.
+
+HEADLINE (36pt):
+  The Invisible Wall Between Patients and Doctors
+
+TOP STAT ROW (4 large callout boxes, teal numbers):
+  ┌─────────────┐  ┌─────────────┐  ┌─────────────┐  ┌─────────────┐
+  │    3.95M    │  │     95%     │  │    Only     │  │   Higher    │
+  │  Foreign    │  │ Hospitals   │  │  43 of      │  │  Mortality  │
+  │  Residents  │  │  not ready  │  │  79,000     │  │  Foreign    │
+  │  in Japan   │  │  for them   │  │  clinics    │  │  Patients   │
+  │  (Record    │  │  (Japan     │  │  certified  │  │  (The       │
+  │  High 2025) │  │  Hospital   │  │  for intl   │  │  Lancet)    │
+  │             │  │  Assoc.)    │  │  patients   │  │             │
+  └─────────────┘  └─────────────┘  └─────────────┘  └─────────────┘
+
+THREE PROBLEM CARDS (icon + title + 2 lines):
+
+🚫  Card 1: Language = Rejection
+    Title: Doctors refuse treatment without interpreters
+    Body: 90% of low-fluency foreign residents experience
+          significant distress at Japanese hospitals.
+          (PubMed, 2021)
+
+💔  Card 2: The Sentiment Gap
+    Title: Interpreters translate words. Not feelings.
+    Body: "I feel heavy here" → becomes "chest pain."
+          The emotional signal that guides diagnosis — lost.
+          This causes misdiagnosis and higher mortality.
+
+💸  Card 3: The Cost Barrier
+    Title: A human interpreter costs ¥30,000–¥80,000 per half-day
+    Body: Most foreign workers earn ¥30,000 per day.
+          Interpretation is unaffordable for routine clinic visits.
+          (Japan Convention Services, 2025)
+
+SPEAKER NOTES (45 seconds):
+"Every day in Japan, 3.95 million foreign residents need medical care.
+95% of hospitals say language is their biggest concern. There are only
+43 hospitals certified for international patients — out of 79,000
+clinics. The current solution? A human interpreter at ¥30,000 to
+¥80,000 per half-day. For a worker earning ¥30,000 per day, that is
+simply not an option. So they go without. And The Lancet has documented
+the result — foreign residents die at higher rates from preventable
+diseases. Not because Japanese medicine is bad. Because the diagnosis
+never happened properly."
+
+──────────────────────────────────────────────────────────────────────────
+SLIDE 3 — THE SOLUTION  (0:55–1:25)
+──────────────────────────────────────────────────────────────────────────
+
+VISUAL: Two equal panels side by side on dark background.
+Left panel has teal left border. Right panel has purple left border.
+Center: connecting arrow with "One Patient Visit" text.
+
+HEADLINE (32pt, above panels):
+  One Patient Visit. Two AI Systems. Zero Barriers.
+
+LEFT PANEL — ⛩️ OMOTENASHI CARE (teal accent)
+  Badge: For Patients
+  Subhead: Be truly heard. In your language.
+  Icon rows:
+  🌏  Speaks Thai, Vietnamese, Chinese, Korean + 6 more
+  🧠  MiniMax AI: translate + extract symptoms + read emotion
+  ⚠️  Urgency flagged: LOW / MEDIUM / HIGH in real time
+  📋  Doctor receives Japanese clinical summary instantly
+  🔊  Doctor's response spoken back in patient's language
+
+CENTER CONNECTOR:
+  ← Same Visit →
+  Both apps activate
+
+RIGHT PANEL — ⚙️ KAIZEN AGENT (purple accent)
+  Badge: For Clinic Staff
+  Subhead: 45 min of admin. Done in 3 seconds.
+  Icon rows:
+  📅  Follow-up appointment — auto-scheduled
+  📄  Patient intake summary — auto-filed
+  📧  Email to patient in their language — auto-sent
+  👩‍⚕️  Staff tasks — auto-assigned with deadlines
+  🧾  Invoice ¥ + insurance split — auto-generated
+  📦  Supply inventory — auto-checked and flagged
+
+SPEAKER NOTES (30 seconds):
+"We built two apps that work as one ecosystem. Omotenashi Care handles
+the human moment — the patient being heard, the doctor understanding
+the real clinical picture. Kaizen Agent handles everything that happens
+after — the 45 minutes of admin that currently requires a human to
+operate. Together, they cover the entire patient visit, end to end."
+
+──────────────────────────────────────────────────────────────────────────
+SLIDE 4 — HOW IT WORKS  (1:25–1:50)
+──────────────────────────────────────────────────────────────────────────
+
+VISUAL: Dark slide. Horizontal 5-step flow diagram. Each step in a
+rounded teal-bordered card. Arrows connecting steps.
+
+HEADLINE (32pt):
+  From First Word to Last Task — Fully Automated
+
+FLOW (5 cards, left to right):
+
+[ 1 🗣️ ]          [ 2 🧠 ]          [ 3 📋 ]          [ 4 🔊 ]          [ 5 ⚙️ ]
+Patient Speaks   MiniMax AI        Doctor Sees       Doctor Responds   Kaizen Agent
+Thai / Vietnamese Translate        Japanese          MiniMax translates 6 tasks
+Chinese / Korean  Extract symptoms  Clinical Note     back to patient   auto-generated
+Any language      Detect sentiment  Symptoms tagged   Language + voice  in 3 seconds
+                  Rate urgency      HIGH urgency      via Agora         Zero admin
+
+BOTTOM NOTE (small muted text):
+"30% of all foreigners in Japan needed language assistance at medical facilities.
+(National Center for Global Health, 2024)"
+
+SPEAKER NOTES (25 seconds):
+"The flow is simple. Patient speaks — MiniMax understands with emotional
+context — doctor sees a clean Japanese clinical note with urgency flagged.
+Doctor responds — patient hears it in their own language. And the moment
+the consultation ends, Kaizen Agent silently generates every operational
+task the clinic needs. No human in the loop. No delay."
+
+──────────────────────────────────────────────────────────────────────────
+SLIDE 5 — MARKET + TECH STACK  (1:50–2:15)
+──────────────────────────────────────────────────────────────────────────
+
+VISUAL: Two-column layout. Left: tech stack cards. Right: market stats.
+
+HEADLINE (32pt):
+  A Real Market. The Right Tools. Perfect Timing.
+
+LEFT COLUMN — TECH STACK (3 cards):
+  Card 1: 🛠️ TRAE
+          AI-native IDE — built entire app in 4 hours
+
+  Card 2: 🎙️ MiniMax
+          Multilingual LLM + emotionally expressive TTS
+          Translation · Sentiment · Clinical extraction
+
+  Card 3: 📡 Agora
+          Ultra-low latency real-time audio/video
+          Patient ↔ Doctor live connection
+
+RIGHT COLUMN — MARKET OPPORTUNITY (4 stat boxes):
+  ┌──────────────────────────────────┐
+  │  $330M → $780M                   │
+  │  Global medical interpreter      │
+  │  market by 2033 (+11.5% CAGR)    │
+  └──────────────────────────────────┘
+  ┌──────────────────────────────────┐
+  │  6.74 Million                    │
+  │  Foreign workers Japan needs     │
+  │  by 2040 — the demand is here    │
+  └──────────────────────────────────┘
+  ┌──────────────────────────────────┐
+  │  79,000 Clinics in Japan         │
+  │  Only 43 certified for           │
+  │  international patients          │
+  └──────────────────────────────────┘
+  ┌──────────────────────────────────┐
+  │  ¥15,000/month vs ¥30,000/day    │
+  │  Our cost vs human interpreter   │
+  │  98% cost reduction              │
+  └──────────────────────────────────┘
+
+POLICY TAILWIND NOTE (small text, bottom):
+  "Japan's Specified Skilled Worker visa holders grew 17,448% in 5 years.
+   The government is mandating multilingual healthcare — but has no AI solution yet."
+
+SPEAKER NOTES (25 seconds):
+"The market is real. $330 million globally, growing to $780 million by
+2033. Japan needs 6.74 million foreign workers by 2040 — that number is
+already growing faster than projected. 79,000 clinics exist. 43 are ready
+for international patients. The gap between 43 and 79,000 is our market."
+
+──────────────────────────────────────────────────────────────────────────
+SLIDE 6 — LIVE DEMO  (2:15–2:45)
+──────────────────────────────────────────────────────────────────────────
+
+VISUAL: Dark slide, center-focused. Scenario box at top. Two app
+mockup screenshots side by side. Timeline bar at bottom.
+
+HEADLINE (36pt, teal):
+  See It Live
+
+SCENARIO BOX (rounded card, teal border):
+  Patient: Somchai · 52y · Thai · Cardiology · Dr. Tanaka
+  Says: "ฉันรู้สึกหนักที่หน้าอก โดยเฉพาะเวลาขึ้นบันได"
+        ("I feel heavy in my chest when climbing stairs")
+
+APP SCREENSHOTS — side by side:
+
+LEFT — Omotenashi Care screen:
+  Caption: "3 seconds later — Doctor sees:"
+  Show: 🔴 Urgency: HIGH
+        😰 Sentiment: ANXIOUS
+        Symptoms: Chest heaviness on exertion · Morning dizziness
+        JP Clinical Note: "労作時の胸部圧迫感と起立性めまい..."
+
+RIGHT — Kaizen Agent screen:
+  Caption: "Consultation ends — Agent generates:"
+  Show: 📅 Follow-up: March 8, 10:30 AM — scheduled
+        📧 Thai email — sent automatically
+        🧾 Invoice: ¥8,500 → Patient pays ¥2,550
+        📦 ECG electrodes: ⚠️ LOW — Reorder
+
+TIMELINE BAR (bottom):
+  0s ── Patient speaks ── 3s ── Doctor reads ── 10s ── Doctor responds ── 13s ── Patient hears in Thai ── 15s ── 6 ops tasks done ──► 60s
+
+SPEAKER NOTES (30 seconds):
+"[OPEN APPS] A Thai patient describes chest pain. Three seconds — the
+doctor has a full Japanese clinical note. HIGH urgency flagged. The
+doctor responds. The patient hears it in Thai. Instantly, Kaizen Agent
+has scheduled the follow-up, sent a Thai email, generated the invoice
+at ¥8,500, and flagged low ECG electrode stock. Sixty seconds. Full
+patient visit. Both apps. Zero admin. Zero language barrier."
+
+──────────────────────────────────────────────────────────────────────────
+SLIDE 7 — CLOSE + TEAM  (2:45–3:00)
+──────────────────────────────────────────────────────────────────────────
+
+VISUAL: Full dark navy. Teal gradient coming from bottom left.
+Large central headline. Team cards in a row at bottom.
+
+HEADLINE (52pt bold, centered):
+  "3.95 million people.
+   95% of hospitals not ready.
+   We are."
+
+IMPACT LINE (24pt, teal, centered):
+  No interpreter needed.
+  No patient rejected.
+  No paperwork left undone.
+
+FINAL TAGLINE (18pt, muted, centered):
+  This is what Omotenashi looks like in 2025.
+
+TEAM SECTION (3 cards, bottom row):
+  ┌───────────────────┐  ┌───────────────────┐  ┌───────────────────┐
+  │   [Your Name]     │  │  [Team Member]    │  │  [Team Member]    │
+  │   [Role/Title]    │  │  [Role/Title]     │  │  [Role/Title]     │
+  │   [Background]    │  │  [Background]     │  │  [Background]     │
+  └───────────────────┘  └───────────────────┘  └───────────────────┘
+
+FOOTER:
+  Built with TRAE · MiniMax · Agora  ·  Hackathon 2025
+  ⛩️ Omotenashi AI  ·  ⚙️ Agentic Workforce
+
+SPEAKER NOTES (15 seconds):
+"We built this in 4 hours. The problem is documented by The Lancet,
+PubMed, and Japan's own Hospital Association. The market is growing
+faster than anyone projected. The tools are here. Thank you."
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+PART 3 — CANVA DESIGN SPECS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+COLOR CODES:
+  Background:     #0D1B2A  (deep navy)
+  Teal accent:    #00D4A1  (primary highlight)
+  Purple accent:  #7B61FF  (Kaizen Agent)
+  Warm white:     #F5F0E8  (body text)
+  Muted:          #8899AA  (captions, sources)
+  Danger red:     #FF4D4D  (urgency HIGH)
+  Amber:          #F5A623  (urgency MEDIUM)
+  Card surface:   #1E1E22  (dark cards on dark bg)
+
+FONTS:
+  Headlines:  Syne ExtraBold  OR  Montserrat ExtraBold
+  Body:       DM Sans Light  OR  Inter Regular
+  Stats:      Syne Bold (very large, teal color)
+
+LAYOUT RULES:
+  - Stat callouts: very large number (60-72pt teal) + small label below
+  - Cards: rounded corners (8px), subtle border #2A2A30, dark fill
+  - Teal left-border accent on all content cards (3px)
+  - Slides 1 and 7: full dark, centered content
+  - Slides 2-6: dark bg with lighter card panels
+
+TEMPLATE SEARCH IN CANVA:
+  "dark tech startup pitch deck"
+  "modern healthcare dark presentation"
+  "navy teal minimal pitch"
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+PART 4 — 3-MINUTE TIMING GUIDE
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  0:00–0:10   Slide 1  Title — open with the 95% stat
+  0:10–0:55   Slide 2  Problem — cite The Lancet, Japan Hospital Assoc
+  0:55–1:25   Slide 3  Solution — the ecosystem reveal
+  1:25–1:50   Slide 4  Flow — how it works (brief, visual)
+  1:50–2:15   Slide 5  Market — 79,000 vs 43 is your killer stat
+  2:15–2:45   Slide 6  LIVE DEMO — the real wow moment
+  2:45–3:00   Slide 7  Close — land the final line
+
+KEY JUDGE TRIGGERS:
+  ✅ Cite The Lancet — shows you understand clinical stakes
+  ✅ "95% of hospitals" — from Japan Hospital Association (official)
+  ✅ "43 out of 79,000" — the most visceral gap in the deck
+  ✅ "¥30,000 per day wage vs ¥30,000 interpreter cost" — emotional punch
+  ✅ "Higher mortality from preventable diseases" — the consequence
+  ✅ "Growing 10.5% per year — twice as fast as projected" — urgency
+
+SOURCES TO MENTION IF ASKED:
+  - Immigration Services Agency of Japan (March 2025)
+  - Japan Hospital Association national survey
+  - The Lancet (2019) — "Health-care disparities for foreign residents in Japan"
+  - PubMed (2021) — foreign resident healthcare needs study
+  - BusinessResearchInsights — Global Medical Interpreter Market 2024
+  - Japan Convention Services — interpreter pricing guide
+
+==========================================================================
+END OF PROMPT
+==========================================================================

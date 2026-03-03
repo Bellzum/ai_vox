@@ -1,0 +1,268 @@
+# TRAE Master Prompt — Omotenashi Care
+# Paste this entire file into TRAE AI chat to generate the app
+
+==========================================================================
+HACKATHON BUILD PROMPT
+App: Omotenashi Care (おもてなしケア)
+Track: ⛩️ Omotenashi AI
+Stack: TRAE + MiniMax + Agora
+==========================================================================
+
+## PROBLEM
+
+Every day in Japan, foreign patients walk into hospitals scared and in pain
+— and get turned away or misdiagnosed because of language barriers.
+
+Japan has 3.5 million+ foreign residents plus 35 million tourists per year.
+Thai, Vietnamese, Chinese, Korean, Indonesian patients face:
+
+1. No interpreter available → doctor refuses to treat
+2. Human interpreters translate WORDS not FEELINGS
+   → A Thai patient saying "I feel something pressing here" becomes
+     "chest pain" in Japanese. The emotional urgency is lost.
+3. Patients cannot describe symptoms accurately in Japanese
+4. Doctors miss critical context → misdiagnosis
+5. Foreign patients feel scared, dismissed, and alone
+
+This is the opposite of Omotenashi — Japan's philosophy of wholehearted,
+anticipatory hospitality.
+
+
+## OBJECTIVE
+
+Build "Omotenashi Care" — an AI medical communication bridge that:
+1. Lets patients speak/type symptoms in their native language
+2. Translates AND preserves emotional sentiment (not just words)
+3. Generates a structured clinical note for the doctor in Japanese
+4. Translates the doctor's response warmly back to the patient
+5. (Phase 2) Speaks the response aloud via MiniMax TTS through Agora
+
+
+## SOLUTION
+
+Two-panel Streamlit web app: Patient (left) + Doctor (right)
+
+Core flow:
+  Patient speaks/types in their language
+        ↓
+  [Agora] captures audio stream (Phase 2)
+        ↓
+  [MiniMax STT] speech → text (Phase 2)
+        ↓
+  [MiniMax LLM] → translate + symptoms + sentiment + clinical note
+        ↓
+  Doctor sees structured Japanese summary card
+        ↓
+  Doctor types/speaks response (JP or EN)
+        ↓
+  [MiniMax LLM] → translate to patient language
+        ↓
+  [MiniMax TTS] → warm voice in patient language (Phase 2)
+        ↓
+  [Agora] delivers audio to patient (Phase 2)
+
+
+## TECH STACK
+
+| Tool    | Role                                                        |
+|---------|-------------------------------------------------------------|
+| TRAE    | AI-native IDE — build and iterate the entire app            |
+| MiniMax | LLM (translation + symptom extraction + sentiment analysis) |
+|         | TTS (speak doctor response warmly in patient's language)    |
+|         | STT (transcribe patient voice — Phase 2)                    |
+| Agora   | Real-time audio/video channel between patient and doctor    |
+
+No other external dependencies required for core demo.
+
+
+## FILE STRUCTURE
+
+omotenashi-care/
+├── app.py           ← Main Streamlit UI (two-panel layout)
+├── mock_api.py      ← Mock responses + real API stubs (clearly commented)
+├── config.py        ← API keys, feature flags, language data, MiniMax prompt
+├── requirements.txt ← streamlit, requests, python-dotenv
+└── TRAE_PROMPT.txt  ← This file
+
+
+## SOFTWARE REQUIREMENTS
+
+### Functional
+FR1  Patient selects language from: Thai, Vietnamese, Chinese, Korean,
+     English, Indonesian, Tagalog, Hindi, Arabic, Spanish
+FR2  Patient inputs symptoms via text area (Phase 1) / voice (Phase 2)
+FR3  On "Send to Doctor": system returns within 3 seconds:
+     - Japanese translation of patient's message
+     - List of detected symptoms (as tag pills)
+     - Sentiment: anxious | calm | distressed | confused
+     - Urgency: low | medium | high
+     - Clinical note in Japanese
+FR4  Doctor sees all above in a structured summary card
+FR5  Doctor types response in Japanese or English
+FR6  System translates and delivers response to patient in their language
+FR7  (Phase 2) MiniMax TTS speaks doctor response warmly in patient language
+FR8  (Phase 2) Agora connects patient and doctor voice/video
+
+### Non-Functional
+NFR1  App runs in mock/demo mode with NO API keys (for testing)
+NFR2  Two-panel responsive layout
+NFR3  Session state managed via Streamlit st.session_state
+NFR4  All API calls wrapped in try/except with graceful fallback to mock
+
+
+## UI DESIGN
+
+Color palette:
+  --parchment:   #F9F5EE  (background — warm Japanese paper)
+  --torii:       #C0392B  (accent red — torii gate)
+  --matcha:      #4A7C59  (patient panel — calm green)
+  --indigo:      #2C3E7A  (doctor panel — professional blue)
+  --gold:        #B8860B  (translated response — warm gold)
+  --ink:         #1A1208  (text)
+
+Fonts: Noto Serif JP (headings) + Noto Sans JP (body) from Google Fonts
+
+Layout:
+  - Full-width header with ⛩️ icon + app name "OmotenshiCare"
+  - Two equal columns: Patient (matcha theme) | Doctor (indigo theme)
+  - Session active banner between header and panels
+  - Sentiment tags: color-coded (red=anxious, gold=distressed,
+    matcha=calm, indigo=confused)
+  - Urgency tags: red=high, gold=medium, matcha=low
+  - Symptom pills in matcha green
+
+Patient panel shows:
+  1. Language selector dropdown
+  2. "Start Session" button
+  3. Symptom text area
+  4. "Send to Doctor" button
+  5. What patient said (transcript box)
+  6. Doctor's reply translated to patient language (gold box)
+
+Doctor panel shows:
+  1. Empty state until session starts
+  2. Sentiment tag + Urgency tag
+  3. Japanese translation of patient's message
+  4. Detected symptom pills
+  5. Clinical note in Japanese
+  6. Doctor response text area + "Send & Translate" button
+
+
+## MINIMAX API INTEGRATION
+
+Endpoint: POST https://api.minimax.chat/v1/text/chatcompletion_v2
+Model: abab6.5s-chat
+
+System prompt for symptom analysis:
+"""
+You are a compassionate AI medical communication assistant for Omotenashi Care.
+A foreign patient in Japan has described their symptoms. Your role is to:
+1. Translate their message into natural Japanese
+2. Extract specific medical symptoms as a list
+3. Assess their emotional sentiment: anxious | calm | distressed | confused
+4. Rate clinical urgency: low | medium | high
+5. Write a concise, professional clinical note in Japanese for the doctor
+
+Respond ONLY with valid JSON — no markdown, no explanation:
+{
+  "translation_jp": "natural Japanese translation",
+  "symptoms": ["symptom 1", "symptom 2", "symptom 3"],
+  "sentiment": "anxious",
+  "urgency": "high",
+  "doctor_summary": "concise clinical note in Japanese"
+}
+"""
+
+Request body:
+{
+  "model": "abab6.5s-chat",
+  "messages": [
+    {"role": "system", "content": "<system prompt above>"},
+    {"role": "user", "content": "Patient language: Thai\nPatient said: <text>"}
+  ],
+  "temperature": 0.2,
+  "max_tokens": 800
+}
+
+MiniMax TTS endpoint: POST https://api.minimax.chat/v1/t2a_v2
+{
+  "model": "speech-01-turbo",
+  "text": "<translated doctor response>",
+  "voice_setting": {
+    "voice_id": "female-thai-1",
+    "speed": 0.9,
+    "emotion": "gentle"
+  }
+}
+
+
+## MOCK DATA (use when API keys not available)
+
+Demo scenario:
+  Patient language: Thai
+  Patient input: "ฉันรู้สึกหนักที่หน้าอก โดยเฉพาะเวลาขึ้นบันได และวิงเวียนตอนเช้า"
+
+Expected mock output:
+  translation_jp: "階段を上るときに特に胸が重く感じます。毎朝めまいもあります。"
+  symptoms: ["Chest heaviness on exertion", "Morning dizziness", "Possible dyspnea"]
+  sentiment: "anxious"
+  urgency: "high"
+  doctor_summary: "患者は労作時の胸部圧迫感と起立性めまいを訴えています。
+                   心臓疾患の可能性を考慮し、心電図検査を優先してください。"
+
+Doctor response: "心電図検査をお勧めします。検査まで安静にしてください。"
+Patient hears (Thai): "แพทย์แนะนำให้ตรวจคลื่นไฟฟ้าหัวใจ
+                       กรุณาพักผ่อนจนกว่าจะถึงเวลาตรวจ"
+
+
+## BUILD PHASES
+
+### Phase 1 — Core Demo (build first, must run for judging)
+ [ ] Two-panel Streamlit layout with CSS styling
+ [ ] Language selector (10 languages)
+ [ ] Session state management
+ [ ] Symptom text area input
+ [ ] Mock analyze_symptoms() returning full JSON
+ [ ] Doctor summary card (all fields rendered)
+ [ ] Doctor text input + send button
+ [ ] Mock translate doctor response
+ [ ] Color-coded sentiment + urgency tags
+ [ ] Symptom pills
+
+### Phase 2 — Real APIs (when keys arrive)
+ [ ] Set USE_REAL_APIS = True in config.py
+ [ ] Replace mock_analyze_symptoms() with MiniMax LLM call
+ [ ] Replace mock_doctor_response_translate() with MiniMax translation
+ [ ] Add MiniMax TTS → st.audio() for doctor response playback
+ [ ] Add Agora Web SDK via st.components.v1.html() for voice channel
+
+### Phase 3 — Polish
+ [ ] Add Agora video panel embed
+ [ ] Add session history sidebar
+ [ ] Loading spinners + animations
+
+
+## DEMO SCRIPT (60 seconds for judges)
+
+1. Open app → click "Start Session" → select Thai
+2. Type: "ฉันรู้สึกหนักที่หน้าอก โดยเฉพาะเวลาขึ้นบันได"
+3. Click "Send to Doctor"
+4. Show doctor panel: urgency HIGH + Japanese clinical note
+5. Doctor types: "心電図検査をお勧めします"
+6. Patient sees Thai translation
+7. Say: "No interpreter needed. No rejection. Just Omotenashi."
+
+
+## SUCCESS CRITERIA
+
+Demo succeeds if:
+✅ Patient selects Thai, types symptoms, sees doctor receive Japanese summary
+✅ Urgency HIGH is visible and color-coded red
+✅ Doctor responds and patient receives Thai translation
+✅ End-to-end demo completes in under 60 seconds
+✅ App runs without API keys in mock mode
+
+
+==========================================================================
+END OF PROMPT
+==========================================================================

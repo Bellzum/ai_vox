@@ -1,0 +1,357 @@
+==========================================================================
+CANVA PRESENTATION PROMPT — Omotenashi Care × Kaizen Agent
+Hackathon Pitch Deck · 3 Minutes · 7 Slides
+==========================================================================
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+PART 1 — CANVA MAGIC DESIGN PROMPT
+Paste this into Canva AI / Magic Design to generate the base deck
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Create a 7-slide hackathon pitch deck presentation with a professional,
+modern dark theme. Use deep navy (#0D1B2A) as the primary background,
+teal (#00D4A1) as the main accent color, and warm white (#F5F0E8) for
+body text. Use a bold sans-serif font for headlines and a clean light
+font for body. The deck is for a healthcare AI startup competing in a
+hackathon in Japan.
+
+Slide 1 — Title slide. Dark navy background. Large bold headline:
+"No Patient Left Behind" in white. Subtitle: "Omotenashi Care ×
+Kaizen Agent — AI-Powered Healthcare Communication for Japan".
+Small tagline below: "⛩️ Omotenashi AI  ⚙️ Agentic Workforce".
+Bottom right: hackathon badge graphic. Teal accent bar on left edge.
+
+Slide 2 — Problem slide. Dark background. Large stat callouts:
+"3.5M+ foreign residents in Japan", "35M tourists/year",
+"1 in 3 foreign patients face language barriers in hospitals".
+Headline: "The Invisible Wall Between Patients and Doctors".
+Three problem columns with icons: (1) Language Barrier — doctors
+refuse treatment without interpreters; (2) Lost in Translation —
+human interpreters miss emotion and sentiment; (3) Admin Overload —
+45 minutes of paperwork after every 15-minute consultation.
+
+Slide 3 — Solution overview (ecosystem). Two-panel layout side by side.
+Left panel (teal accent): "⛩️ Omotenashi Care" — AI communication
+bridge for foreign patients. Patient speaks their language, AI
+translates and extracts symptoms with emotion, doctor receives
+Japanese clinical summary. Right panel (purple accent): "⚙️ Kaizen
+Agent" — AI ops manager for small clinics. One click after
+consultation auto-generates 6 tasks: appointment, summary, email,
+staff tasks, invoice, supply check. Center connecting element with
+arrow: "One Patient Visit — Two Apps Activated".
+
+Slide 4 — How it works (flow diagram). Dark background. Horizontal
+flow with 5 steps shown as connected nodes:
+Step 1: Patient speaks (Thai/Vietnamese/Chinese/Korean)
+Step 2: MiniMax AI — translate + detect symptoms + sentiment
+Step 3: Doctor sees Japanese clinical summary card
+Step 4: Doctor responds — MiniMax translates back + speaks aloud
+Step 5: Kaizen Agent auto-generates all 6 post-visit ops tasks
+Each step in a rounded card with a teal icon. Arrows connecting steps.
+
+Slide 5 — Tech stack + market. Left half: tech stack as 3 logo cards:
+TRAE (AI IDE), MiniMax (voice + translation), Agora (real-time audio).
+Right half: market opportunity stats in large callout boxes:
+"¥2.8 Trillion — Japan healthcare market",
+"3.5M+ foreign patients underserved",
+"40 patients/day × 45 min admin = 30 hrs wasted weekly per clinic".
+
+Slide 6 — Live demo slide. Full-width dark slide. Center text:
+"Live Demo" in large teal letters. Below: two app screenshots
+side by side — left shows Omotenashi Care patient panel with Thai
+input and Japanese clinical summary, right shows Kaizen Agent ops
+dashboard with 6 auto-generated task cards. Caption below:
+"Thai patient speaks → Doctor diagnoses → 6 ops tasks auto-generated
+— in under 60 seconds."
+
+Slide 7 — Closing/team slide. Dark navy background with teal gradient
+accent. Large center headline: "45 Minutes of Admin. 3 Seconds.
+That's Kaizen." Subtext: "No interpreter needed. No patient rejected.
+No paperwork left undone." Bottom section: team names and roles in
+clean card layout. Final tagline at bottom: "Built with TRAE ·
+MiniMax · Agora — Hackathon 2025".
+
+Style notes: Use consistent teal (#00D4A1) accent lines on left edge of
+content cards. Rounded rectangle cards for all stat callouts. No plain
+bullet lists — use icon + text rows instead. Dark sandwich style:
+slides 1 and 7 are full dark, slides 2-6 are dark with lighter
+content panels for contrast.
+
+==========================================================================
+PART 2 — SLIDE-BY-SLIDE SCRIPT
+Exact text for each slide + what to say during the 3-minute pitch
+==========================================================================
+
+──────────────────────────────────────────────────────────────────────────
+SLIDE 1 — TITLE  (0:00–0:10)
+──────────────────────────────────────────────────────────────────────────
+HEADLINE:     No Patient Left Behind
+SUBHEADLINE:  Omotenashi Care × Kaizen Agent
+TAGLINE:      AI-Powered Healthcare Communication for Japan
+BADGES:       ⛩️ Omotenashi AI   ⚙️ Agentic Workforce   🔧 TRAE · MiniMax · Agora
+
+SPEAKER NOTES:
+"Good [morning/afternoon]. We built two apps in 4 hours that solve
+the same problem from opposite sides. Let us show you."
+
+──────────────────────────────────────────────────────────────────────────
+SLIDE 2 — PROBLEM  (0:10–0:50)
+──────────────────────────────────────────────────────────────────────────
+HEADLINE:     The Invisible Wall Between Patients and Doctors
+
+STAT 1:  3.5M+          LABEL: Foreign residents in Japan
+STAT 2:  35M            LABEL: Tourists per year
+STAT 3:  1 in 3         LABEL: Face language barriers at hospitals
+STAT 4:  45 min         LABEL: Admin work per 15-min consultation
+
+PROBLEM CARDS:
+🚫  Language Barrier
+    Doctors refuse treatment without a certified interpreter.
+    Foreign patients — turned away when they need help most.
+
+💔  Sentiment Gap
+    Human interpreters translate words, not feelings.
+    "I feel something heavy here" → becomes just "chest pain."
+    The emotional signal that guides diagnosis — lost.
+
+⏱️  Admin Overload
+    Every consultation generates 6 manual tasks for clinic staff.
+    45 minutes of repetitive admin work. Per patient. Every day.
+
+SPEAKER NOTES:
+"Every day in Japan, foreign patients walk into hospitals scared and
+in pain — and get turned away because of language. Even when
+interpreters exist, they translate words, not feelings. And when the
+consultation finally happens, the clinic staff spends 45 minutes on
+manual paperwork for every single visit. These three problems have
+one thing in common: they're all solvable with AI."
+
+──────────────────────────────────────────────────────────────────────────
+SLIDE 3 — ECOSYSTEM SOLUTION  (0:50–1:20)
+──────────────────────────────────────────────────────────────────────────
+HEADLINE:     One Patient Visit. Two AI Systems. Zero Barriers.
+
+LEFT PANEL (teal) — ⛩️ OMOTENASHI CARE
+Subhead:      For Patients
+Description:  Speak in your language. Be truly understood.
+Bullets (icon rows):
+  🌏  Patient speaks Thai, Vietnamese, Chinese, Korean...
+  🧠  MiniMax AI: translate + detect symptoms + read emotion
+  📋  Doctor receives Japanese clinical summary instantly
+  🔊  Doctor's response spoken back in patient's language
+
+RIGHT PANEL (purple) — ⚙️ KAIZEN AGENT
+Subhead:      For Clinic Staff
+Description:  One click. Six tasks. Zero admin work.
+Bullets (icon rows):
+  📅  Appointment scheduled automatically
+  📄  Patient intake summary filed
+  📧  Follow-up email sent in patient's language
+  👩‍⚕️  Staff tasks assigned with deadlines
+  🧾  Invoice generated (¥ + insurance split)
+  📦  Supply inventory checked and flagged
+
+CENTER CONNECTOR:
+  ← Same Patient Visit →
+  Both apps activate together
+
+SPEAKER NOTES:
+"We built two apps that work as one ecosystem. Omotenashi Care
+handles the human moment — the patient being heard, the doctor
+understanding. Kaizen Agent handles everything that happens after —
+the invisible administrative machine that currently requires a human
+to operate. Together, they cover the full patient visit."
+
+──────────────────────────────────────────────────────────────────────────
+SLIDE 4 — HOW IT WORKS  (1:20–1:50)
+──────────────────────────────────────────────────────────────────────────
+HEADLINE:     From First Word to Last Task — Fully Automated
+
+FLOW DIAGRAM (5 steps, left to right with arrows):
+
+[ 1 🗣️ Patient Speaks ]
+  Any language
+  Thai · Vietnamese
+  Chinese · Korean
+        ↓
+[ 2 🧠 MiniMax AI ]
+  Translate
+  Extract symptoms
+  Detect sentiment
+  Rate urgency
+        ↓
+[ 3 📋 Doctor Summary ]
+  Japanese clinical note
+  Symptom tags
+  HIGH / MEDIUM / LOW
+  urgency flag
+        ↓
+[ 4 🔊 Doctor Responds ]
+  MiniMax translates back
+  TTS speaks warmly
+  in patient's language
+  via Agora
+        ↓
+[ 5 ⚙️ Kaizen Agent ]
+  6 tasks auto-generated
+  in 3 seconds
+  Zero manual work
+
+SPEAKER NOTES:
+"The flow is simple. Patient speaks — MiniMax understands and
+translates with emotional context — doctor sees a clean Japanese
+clinical note — responds — patient hears it in their own language.
+And the moment the consultation ends, Kaizen Agent silently generates
+every operational task the clinic needs. No human in the loop."
+
+──────────────────────────────────────────────────────────────────────────
+SLIDE 5 — TECH STACK + MARKET  (1:50–2:10)
+──────────────────────────────────────────────────────────────────────────
+HEADLINE:     Built on the Right Tools. Targeting a Real Market.
+
+TECH STACK (3 cards):
+  🛠️  TRAE
+      AI-native IDE
+      Built the entire app
+      in 4 hours
+
+  🎙️  MiniMax
+      Multilingual LLM
+      Emotionally expressive TTS
+      Medical translation
+
+  📡  Agora
+      Real-time audio/video
+      Ultra-low latency
+      Patient ↔ Doctor channel
+
+MARKET STATS (3 callout boxes):
+  ¥2.8 Trillion     Japan healthcare market size
+  3.5M+             Foreign patients underserved today
+  30hrs/week        Admin time wasted per small clinic
+
+SPEAKER NOTES:
+"Three tools. Each doing exactly what it's best at. TRAE let us build
+fast. MiniMax handles all the language and voice intelligence.
+Agora connects patient to doctor in real time. The market is real —
+Japan's healthcare system is large, underserved for foreign patients,
+and drowning in admin inefficiency."
+
+──────────────────────────────────────────────────────────────────────────
+SLIDE 6 — LIVE DEMO  (2:10–2:45)
+──────────────────────────────────────────────────────────────────────────
+HEADLINE:     See It Live
+
+DEMO SCENARIO BOX:
+  Patient: Somchai, 52y · Thai · Dr. Tanaka · Cardiology
+  Input:   "ฉันรู้สึกหนักที่หน้าอก โดยเฉพาะเวลาขึ้นบันได"
+           ("I feel heavy in my chest when climbing stairs")
+
+APP SCREENSHOT CAPTIONS:
+  LEFT — Omotenashi Care:
+    Thai input → Japanese clinical note
+    Urgency: 🔴 HIGH · Sentiment: Anxious
+    Symptoms: Chest heaviness · Morning dizziness
+
+  RIGHT — Kaizen Agent:
+    📅 Follow-up: March 8, 10:30 AM
+    📧 Thai email sent automatically
+    🧾 Invoice: ¥8,500 → Patient pays ¥2,550
+    📦 ECG electrodes: ⚠️ LOW — Reorder
+
+TIMELINE BAR:
+  0s ──── Patient speaks ──── 3s ──── Doctor reads ──── 6s ──── 6 tasks done ──── 60s
+
+SPEAKER NOTES:
+"Let me show you. [OPEN APPS] A Thai patient describes chest pain.
+Watch — in 3 seconds the doctor has a full Japanese clinical note
+with HIGH urgency flagged. The doctor responds. The patient hears
+it in Thai. And instantly, Kaizen Agent has scheduled the follow-up,
+sent a Thai email, generated the invoice, and flagged low supplies.
+Sixty seconds. Full patient visit. Both apps."
+
+──────────────────────────────────────────────────────────────────────────
+SLIDE 7 — CLOSING + TEAM  (2:45–3:00)
+──────────────────────────────────────────────────────────────────────────
+HEADLINE:     45 Minutes of Admin. 3 Seconds. That's Kaizen.
+
+SUBHEADLINE:  No interpreter needed.
+              No patient rejected.
+              No paperwork left undone.
+
+CLOSING LINE: This is what Omotenashi looks like in 2025.
+
+TEAM CARDS:
+  [Your name]     [Role — e.g. Lead Developer / Researcher]
+  [Team member]   [Role]
+  [Team member]   [Role]
+
+FOOTER:
+  Built with ❤️ using TRAE · MiniMax · Agora
+  Hackathon 2025 · ⛩️ Omotenashi AI + ⚙️ Agentic Workforce
+
+SPEAKER NOTES:
+"We built this in 4 hours. The problem is real. The technology is
+ready. And Japan's 3.5 million foreign patients — and the clinics
+that serve them — need this now. Thank you."
+
+==========================================================================
+PART 3 — CANVA SETUP INSTRUCTIONS
+Step-by-step to build this in Canva
+==========================================================================
+
+OPTION A — Magic Design (fastest, ~10 min)
+1. Go to canva.com → Create a design → Presentation (16:9)
+2. Click "Magic Design" or "AI" in the left panel
+3. Paste the PART 1 prompt above
+4. Select the generated design closest to dark/teal theme
+5. Replace placeholder text with PART 2 slide content above
+6. Adjust colors: background #0D1B2A, accent #00D4A1, text #F5F0E8
+
+OPTION B — Template + Manual (most control, ~20 min)
+1. Search Canva templates: "dark pitch deck" or "startup pitch"
+2. Pick one with dark background and strong accent colors
+3. Adapt to 7 slides using PART 2 content above
+4. Customize brand colors to match: navy + teal + white
+
+RECOMMENDED CANVA TEMPLATE SEARCH TERMS:
+  "dark tech startup pitch deck"
+  "modern healthcare presentation dark"
+  "navy teal pitch deck hackathon"
+
+COLOR CODES FOR CANVA:
+  Primary background:  #0D1B2A  (deep navy)
+  Accent / highlight:  #00D4A1  (teal green)
+  Secondary accent:    #7B61FF  (purple — for Kaizen Agent)
+  Body text:           #F5F0E8  (warm white)
+  Muted text:          #8899AA  (slate)
+  Warning / urgent:    #FF4D4D  (red)
+  Medium urgency:      #F5A623  (amber)
+
+FONT SUGGESTIONS (available in Canva):
+  Headlines:  Syne Bold OR Montserrat ExtraBold OR Space Grotesk Bold
+  Body:       DM Sans OR Inter Light OR Nunito
+
+==========================================================================
+PART 4 — 3-MINUTE TIMING GUIDE
+==========================================================================
+
+  0:00–0:10   Slide 1  Title — hook the room
+  0:10–0:50   Slide 2  Problem — make them feel the pain (40 sec)
+  0:50–1:20   Slide 3  Solution — the ecosystem reveal (30 sec)
+  1:20–1:50   Slide 4  How it works — the flow (30 sec)
+  1:50–2:10   Slide 5  Tech + market — credibility (20 sec)
+  2:10–2:45   Slide 6  LIVE DEMO — the wow moment (35 sec)
+  2:45–3:00   Slide 7  Close + team — land it (15 sec)
+
+KEY RULES FOR 3-MINUTE PITCHES:
+  ✅ Spend the most time on Problem + Demo (those win judges)
+  ✅ Tech slide is fast — just name the tools, don't explain them
+  ✅ Close with ONE memorable sentence judges will repeat
+  ✅ Practice the demo scenario — same patient, same inputs, every time
+  ❌ Don't read the slides — talk to the judges, not the screen
+  ❌ Don't apologize for what's missing — only show what works
+
+==========================================================================
+END
+==========================================================================

@@ -1,0 +1,177 @@
+# MediVoice — AI Medical Communication App
+# Hackathon Build Prompt for TRAE
+
+## PROBLEM
+Patients — especially foreigners — face critical communication barriers in healthcare:
+- Medical terminology is too complex for patients to understand
+- Foreign patients without interpreters are often rejected by doctors
+- Human interpreters translate words but miss emotional sentiment and nuance
+- Patients cannot accurately describe symptoms in a foreign language
+- Misunderstandings between doctors, nurses, and patients lead to misdiagnosis
+- Even diagnostic tests (blood work, consultations) fail when patient history is incomplete
+
+Real context: Japan has 3.5M+ foreign residents. Thai, Vietnamese, Chinese, Korean patients 
+regularly face rejection or misdiagnosis due to language barriers.
+
+---
+
+## OBJECTIVE
+Build a real-time AI-powered medical communication bridge called **MediVoice** that:
+1. Lets patients speak or type symptoms in their native language
+2. Translates AND preserves emotional sentiment (not just words)
+3. Generates a structured clinical summary for the doctor in Japanese
+4. Translates the doctor's response back to the patient's language
+5. Removes the need for human interpreters in basic consultations
+
+---
+
+## SOLUTION OVERVIEW
+Two-panel web app (Patient view + Doctor view) with an AI layer in between.
+
+Core flow:
+  Patient speaks (any language)
+  → Speech-to-text transcription
+  → AI: translate + extract symptoms + detect sentiment + write clinical note
+  → Doctor sees structured summary card in Japanese
+  → Doctor responds in Japanese/English
+  → AI translates response back to patient language
+  → Patient hears/reads response in their language
+
+Key differentiator: We preserve SENTIMENT, not just words.
+A patient saying "I feel heavy here" in Thai gets tagged as [anxious + cardiac risk]
+— not just translated as "chest discomfort."
+
+---
+
+## TECH STACK
+- Frontend: Streamlit (Python)
+- Real-time audio/video: Agora SDK
+- Speech-to-text: VoiceAI
+- LLM translation + symptom extraction + sentiment: MiniMax API
+- Japanese medical NLP: Shisa.ai
+- Auth + session storage: Supabase
+- Patient history memory (Phase 2): Zilliz vector database
+- IDE: TRAE
+
+---
+
+## SOFTWARE REQUIREMENTS
+
+### Functional Requirements
+FR1. Patient can select their language from: Thai, Vietnamese, Chinese, English, Korean, Indonesian, Tagalog, Hindi, Arabic, Spanish
+FR2. Patient can input symptoms via text (Phase 1) and voice (Phase 2)
+FR3. System must return within 3 seconds: translated text, symptom list, sentiment tag, urgency level, clinical note in Japanese
+FR4. Doctor sees structured summary card with: JP translation, symptoms as tags, sentiment (anxious/calm/distressed/confused), urgency (low/medium/high), clinical note
+FR5. Doctor can type or speak response in Japanese or English
+FR6. System translates doctor response back to patient's language
+FR7. Session is logged to Supabase (patient_id, transcript, analysis JSON, doctor_response, timestamp)
+
+### Non-Functional Requirements
+NFR1. UI must work on mobile and desktop
+NFR2. Two-panel layout: Patient (left) + Doctor (right)
+NFR3. Real-time feel — no full page reloads between steps
+NFR4. Must run in demo/mock mode without API keys for testing
+
+### API Integration Points
+- MiniMax API: POST /v1/text/chatcompletion_v2 — symptom analysis, translation, sentiment
+- Agora: RTC channel for audio/video between patient and doctor
+- VoiceAI: audio bytes → transcript
+- Shisa.ai: Japanese medical term validation
+- Supabase: sessions table (id, patient_language, transcript, analysis, doctor_response, created_at)
+- Zilliz: store symptom embeddings per patient session (Phase 2)
+
+---
+
+## FILE STRUCTURE TO BUILD
+medivoice/
+├── app.py              ← Main Streamlit UI (two-panel layout)
+├── mock_api.py         ← Mock responses for all APIs (for testing without keys)
+├── config.py           ← API keys + feature flags (USE_REAL_APIS = False by default)
+├── requirements.txt    ← streamlit, requests, supabase, python-dotenv
+└── README.md           ← Setup guide + demo script
+
+---
+
+## BUILD STRATEGY (Priority Order)
+
+### PHASE 1 — Core Demo (build this first, must work for demo)
+1. Streamlit two-panel layout (Patient left, Doctor right)
+2. Language selector dropdown (10 languages)
+3. Text input for symptoms
+4. Mock AI analysis function returning: {translation_jp, symptoms[], sentiment, urgency, doctor_summary}
+5. Doctor summary card displaying all fields with color-coded tags
+6. Doctor text input + send button
+7. Mock translation of doctor response back to patient language
+8. Session state management (Streamlit st.session_state)
+
+### PHASE 2 — Real APIs (plug in when keys arrive)
+9. Replace mock_analyze_symptoms() with real MiniMax API call
+10. Replace mock translation with real MiniMax + Shisa.ai
+11. Add Supabase session logging
+12. Add Agora video channel embed via st.components.v1.html()
+13. Add VoiceAI voice input
+
+### PHASE 3 — Memory Layer (if time allows)
+14. Zilliz: embed and store past sessions
+15. On new session: retrieve similar past symptoms for doctor context panel
+
+---
+
+## MiniMax PROMPT (core AI engine)
+Use this exact system prompt for the MiniMax API call:
+
+"""
+You are a medical communication assistant helping bridge language gaps between patients and doctors.
+A patient described their symptoms in {language}. Your job is to:
+1. Translate their message to Japanese
+2. Extract medical symptoms as a list
+3. Assess emotional sentiment: anxious | calm | distressed | confused
+4. Rate urgency: low | medium | high
+5. Write a concise clinical note in Japanese for the doctor
+
+Return ONLY valid JSON, no explanation, no markdown:
+{
+  "translation_jp": "Japanese translation here",
+  "symptoms": ["symptom 1", "symptom 2", "symptom 3"],
+  "sentiment": "anxious",
+  "urgency": "high",
+  "doctor_summary": "Clinical note in Japanese for the doctor"
+}
+"""
+
+---
+
+## UI DESIGN REQUIREMENTS
+- Color palette: Cream background (#F7F3EE), Teal accent (#0A7B6C), Amber for doctor (#E8A020)
+- Fonts: DM Serif Display (headings) + DM Sans (body) from Google Fonts
+- Patient badge: teal background
+- Doctor badge: amber background
+- Sentiment tags: color coded (red=anxious, green=calm, orange=distressed, purple=confused)
+- Urgency tags: red=high, amber=medium, teal=low
+- Symptom chips/pills in teal
+- App name: MediVoice with "Voice" in teal color
+
+---
+
+## DEMO SCENARIO (for testing and judging)
+Patient language: Thai
+Patient input: "I feel heavy in my chest especially when I climb stairs. I feel dizzy every morning."
+
+Expected output to doctor:
+- Translation JP: "階段を上るときに特に胸が重く感じます。毎朝めまいがします。"
+- Symptoms: ["Chest heaviness on exertion", "Morning dizziness", "Dyspnea on exertion"]
+- Sentiment: anxious
+- Urgency: HIGH
+- Clinical note: "患者は労作時の胸部圧迫感と起立性めまいを訴えています。心臓疾患の可能性を考慮し、心電図検査を優先してください。"
+
+Doctor response: "心電図検査をお勧めします。検査まで安静にしてください。"
+Expected patient translation (Thai): "แพทย์แนะนำให้ทำการตรวจคลื่นไฟฟ้าหัวใจ กรุณาพักผ่อนจนกว่าจะถึงเวลาตรวจ"
+
+---
+
+## SUCCESS CRITERIA
+The demo is successful if a judge can watch:
+1. Patient selects Thai → types chest/dizziness symptoms → clicks Send
+2. Doctor panel shows Japanese summary with HIGH urgency in under 3 seconds
+3. Doctor types response → patient sees it in Thai
+Total demo time: 60 seconds
